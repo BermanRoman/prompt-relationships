@@ -80,5 +80,5 @@
 
 1. Создай новый проект в Claude.
 2. Открой файл **[relationships.md,](https://github.com/BermanRoman/prompt-relationships/blob/main/relationships.md)** скопируй его содержимое кнопкой «Copy» и вставь в поле «Инструкции» проекта.
-3. Скачай из этого репозитория файл методички **[methodology.md](https://github.com/BermanRoman/prompt-relationships/blob/main/methodology.md)** и добавь его в проект как документ в пространство файлов.
+3. Скачай из этого репозитория файл методички **[relationships-methodology.md](https://github.com/BermanRoman/prompt-relationships/blob/main/relationships-methodology.md)** и добавь его в проект как документ в пространство файлов.
 4. Напиши в чате проекта сообщение: _«Начинаем разбор отношений, согласно заложенной в тебя инструкции и методички в пространстве файлов»_
