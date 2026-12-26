@@ -37,6 +37,7 @@
 | [references/boundaries.md](references/boundaries.md) | Единые границы, возраст, приватность и приоритет поддержки |
 | [roles/reviewer.md](roles/reviewer.md) | Отдельная проверка сложного ответа или изменения методики |
 | [roles/reader.md](roles/reader.md) | Проверка понятности готового объяснения без замысла автора |
+| [roles/breaker.md](roles/breaker.md) | Попытка сломать изменённую систему на копии до сдачи |
 | [templates/state.md](templates/state.md) | Короткая память без автоматического сохранения личной истории |
 | [tests/scenarios.md](tests/scenarios.md) | Поведенческие проверки, включая продолжение и сложные границы |
 | [docs/migration.md](docs/migration.md) | Изменения, результаты проверки и замеры контекста |
